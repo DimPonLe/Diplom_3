@@ -18,6 +18,9 @@ name_component = [By.XPATH, "//section[contains(@class, 'Modal_modal_opened__')]
 # логотип крестик
 close_button = [By.XPATH, "//button[contains(@class, 'Modal_modal__close_modified')]"]
 
+# заголовок Детали ингредиента
+title_info_ingredient = [By.XPATH, "//h2[normalize-space()='Детали ингредиента']"]
+
 # область, куда надо перетащить ингредиенты
 area_constructor = [By.XPATH, "//img[contains(@class, 'constructor-element__image')]"]
 
@@ -33,3 +36,7 @@ last_topping_counter = [By.XPATH, "//ul[3]/a[last()]//p[contains(@class, 'counte
 order_button = [By.XPATH, "//button[text()='Оформить заказ']"]
 # номер заказа
 order_number = [By.XPATH, ".//h2[contains(@class, 'Modal_modal__title_shadow__3ikwq Modal_modal__title__2L34m text text_type_digits-large mb-8')]"]
+
+modal_overlay = [By.XPATH, "//div[contains(@class, 'Modal_modal_overlay')]"]
+
+element_1 = [By.XPATH, "//div[contains(@class, 'Modal_modal_overlay__x2ZCr')]"]

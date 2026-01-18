@@ -1,0 +1,11 @@
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[chrome]:conftest.py:123 ==============================
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[chrome]:conftest.py:124 НАЧАЛО ТЕСТА: test_navigate_to_login_and_back_to_order[chrome]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: chrome
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_design_page:test_design_page.py:59 Тест: Переход на страницу заказов
+[32mINFO    [0m test_design_page:test_design_page.py:78 Клик на кнопку заказов
+[32mINFO    [0m test_design_page:test_design_page.py:91 Текущий URL: https://stellarburgers.education-services.ru/feed
+[32mINFO    [0m test_design_page:test_design_page.py:94 ✅ URL содержит '/feed'
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: chrome
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[chrome]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_navigate_to_login_and_back_to_order[chrome]
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[chrome]:conftest.py:133 ==============================

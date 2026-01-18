@@ -1,8 +1,11 @@
 import requests
 from faker import Faker
+import logging
 from urls import *
 
-fake = Faker()  # Глобальный экземпляр
+fake = Faker()
+
+logger = logging.getLogger(__name__)
 
 def register_user(max_attempts=5):
 
@@ -13,7 +16,7 @@ def register_user(max_attempts=5):
             'password': fake.password(length=10, special_chars=False, digits=False)
         }
         
-        print(f"Попытка {attempt}: Регистрация {registration_data['email']}")
+        logger.info(f"Попытка {attempt}: Регистрация {registration_data['email']}")
         
         try:
             register_response = requests.post(REGISTER_ENDPOINT, json=registration_data, timeout=10)
@@ -23,9 +26,10 @@ def register_user(max_attempts=5):
                 access_token = response_data.get("accessToken")
                 
                 if not access_token:
+                    logger.error("Access Token отсутствует в ответе!")
                     raise ValueError("Access Token отсутствует в ответе!")
                 
-                print(f"✓ Успешная регистрация: {registration_data['email']}")
+                logger.info(f"Успешная регистрация: {registration_data['email']}")
                 
                 return {
                     'email': registration_data['email'],
@@ -35,18 +39,19 @@ def register_user(max_attempts=5):
                 }
             
             elif register_response.status_code == 403:
-                # Если пользователь уже существует, пробуем с другими данными
-                print(f"✗ Пользователь {registration_data['email']} уже существует")
+                logger.warning(f"Пользователь {registration_data['email']} уже существует")
                 continue  # Переходим к следующей попытке
             
             else:
-                print(f"✗ Ошибка регистрации: {register_response.status_code}")
-                print(f"Ответ сервера: {register_response.text[:100]}...")
+                logger.warning(f"Ошибка регистрации: {register_response.status_code}")
+                logger.debug(f"Ответ сервера: {register_response.text[:100]}...")
                 continue
                 
         except requests.exceptions.RequestException as e:
-            print(f"✗ Ошибка соединения: {e}")
+            logger.error(f"Ошибка соединения: {e}")
             continue
     
     # Если все попытки исчерпаны
-    raise Exception(f"Не удалось зарегистрировать пользователя после {max_attempts} попыток")
+    error_msg = f"Не удалось зарегистрировать пользователя после {max_attempts} попыток"
+    logger.error(error_msg)
+    raise Exception(error_msg)
