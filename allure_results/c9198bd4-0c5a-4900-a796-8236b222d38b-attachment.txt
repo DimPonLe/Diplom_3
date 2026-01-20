@@ -1,0 +1,30 @@
+[32mINFO    [0m test_total_counter_increases_after_order_creation_optimized[chrome]:conftest.py:123 ==============================
+[32mINFO    [0m test_total_counter_increases_after_order_creation_optimized[chrome]:conftest.py:124 НАЧАЛО ТЕСТА: test_total_counter_increases_after_order_creation_optimized[chrome]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: chrome
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_page_order:test_page_order.py:20 Тест: Общий счетчик увеличивается после создания заказа
+[32mINFO    [0m test_page_order:test_page_order.py:26 Шаг 1: Авторизация пользователя
+[32mINFO    [0m pages.login_page:login_page.py:59 Регистрация и логин нового пользователя
+[32mINFO    [0m helpers.register_user:register_user.py:19 Попытка 1: Регистрация brenda4@ya.ru
+[32mINFO    [0m helpers.register_user:register_user.py:32 Успешная регистрация: brenda4@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:64 Зарегистрирован пользователь: brenda4@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:21 Начало логина для пользователя: brenda4@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:47 Нажатие кнопки входа
+[32mINFO    [0m pages.login_page:login_page.py:55 ✅ Логин успешен для пользователя: brenda4@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:70 ✅ Новый пользователь успешно залогинен: brenda4@ya.ru
+[32mINFO    [0m test_page_order:test_page_order.py:33 Шаг 2: Получение начального значения счетчика
+[32mINFO    [0m test_page_order:test_page_order.py:40 Начальный счетчик заказов: 344554
+[32mINFO    [0m test_page_order:test_page_order.py:44 Шаг 3: Переход на главную страницу
+[32mINFO    [0m test_page_order:test_page_order.py:51 Шаг 4: Добавление ингредиентов
+[32mINFO    [0m pages.design_page:design_page.py:40 Перетаскивание ингредиента ['xpath', "//ul[1]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] в конструктор
+[32mINFO    [0m pages.design_page:design_page.py:40 Перетаскивание ингредиента ['xpath', "//ul[2]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] в конструктор
+[32mINFO    [0m test_page_order:test_page_order.py:63 Ингредиенты добавлены в конструктор
+[32mINFO    [0m test_page_order:test_page_order.py:67 Шаг 5: Оформление заказа
+[32mINFO    [0m test_page_order:test_page_order.py:77 ✅ Заказ создан успешно
+[32mINFO    [0m test_page_order:test_page_order.py:81 Шаг 6: Проверка обновленного счетчика
+[32mINFO    [0m test_page_order:test_page_order.py:87 Конечный счетчик заказов: 344555
+[32mINFO    [0m test_page_order:test_page_order.py:91 Проверка: было 344554, стало 344555
+[32mINFO    [0m test_page_order:test_page_order.py:94 ✅ Счетчик увеличился на 1 - тест пройден
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: chrome
+[32mINFO    [0m test_total_counter_increases_after_order_creation_optimized[chrome]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_total_counter_increases_after_order_creation_optimized[chrome]
+[32mINFO    [0m test_total_counter_increases_after_order_creation_optimized[chrome]:conftest.py:133 ==============================

@@ -1,0 +1,14 @@
+[32mINFO    [0m test_counter_increases_correctly[firefox-\u0431\u0443\u043b\u043a\u0430 +2]:conftest.py:123 ==============================
+[32mINFO    [0m test_counter_increases_correctly[firefox-\u0431\u0443\u043b\u043a\u0430 +2]:conftest.py:124 НАЧАЛО ТЕСТА: test_counter_increases_correctly[firefox-\u0431\u0443\u043b\u043a\u0430 +2]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: firefox
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_design_page:test_design_page.py:162 Тест: Проверка счетчика для булка
+[32mINFO    [0m test_design_page:test_design_page.py:174 Начальное значение счетчика булка: 0
+[32mINFO    [0m test_design_page:test_design_page.py:177 Добавление булка
+[32mINFO    [0m pages.design_page:design_page.py:45 Добавление ингредиента ['xpath', "//ul[1]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] через JS
+[32mINFO    [0m test_design_page:test_design_page.py:188 Конечное значение счетчика булка: 2
+[32mINFO    [0m test_design_page:test_design_page.py:192 Ожидаемое значение: 2
+[32mINFO    [0m test_design_page:test_design_page.py:195 ✅ Счетчик булка увеличился правильно: 0 → 2
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: firefox
+[32mINFO    [0m test_counter_increases_correctly[firefox-\u0431\u0443\u043b\u043a\u0430 +2]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_counter_increases_correctly[firefox-\u0431\u0443\u043b\u043a\u0430 +2]
+[32mINFO    [0m test_counter_increases_correctly[firefox-\u0431\u0443\u043b\u043a\u0430 +2]:conftest.py:133 ==============================

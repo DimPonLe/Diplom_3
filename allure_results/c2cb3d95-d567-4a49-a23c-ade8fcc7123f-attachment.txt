@@ -1,0 +1,13 @@
+[32mINFO    [0m test_click_cross_close_info_window[chrome-\u0441\u043e\u0443\u0441]:conftest.py:123 ==============================
+[32mINFO    [0m test_click_cross_close_info_window[chrome-\u0441\u043e\u0443\u0441]:conftest.py:124 НАЧАЛО ТЕСТА: test_click_cross_close_info_window[chrome-\u0441\u043e\u0443\u0441]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: chrome
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_design_page:test_design_page.py:130 Тест: Закрытие окна деталей для соус
+[32mINFO    [0m test_design_page:test_design_page.py:136 Открытие окна для соус
+[32mINFO    [0m test_design_page:test_design_page.py:142 Клик на крестик для закрытия
+[32mINFO    [0m pages.design_page:design_page.py:29 Закрытие окна информации об ингредиенте
+[32mINFO    [0m test_design_page:test_design_page.py:149 Окно не видимо: True
+[32mINFO    [0m test_design_page:test_design_page.py:152 ✅ Окно для соус успешно закрыто
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: chrome
+[32mINFO    [0m test_click_cross_close_info_window[chrome-\u0441\u043e\u0443\u0441]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_click_cross_close_info_window[chrome-\u0441\u043e\u0443\u0441]
+[32mINFO    [0m test_click_cross_close_info_window[chrome-\u0441\u043e\u0443\u0441]:conftest.py:133 ==============================

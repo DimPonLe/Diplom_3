@@ -1,0 +1,14 @@
+[32mINFO    [0m test_counter_increases_correctly[chrome-\u0441\u043e\u0443\u0441 +1]:conftest.py:123 ==============================
+[32mINFO    [0m test_counter_increases_correctly[chrome-\u0441\u043e\u0443\u0441 +1]:conftest.py:124 НАЧАЛО ТЕСТА: test_counter_increases_correctly[chrome-\u0441\u043e\u0443\u0441 +1]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: chrome
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_design_page:test_design_page.py:162 Тест: Проверка счетчика для соус
+[32mINFO    [0m test_design_page:test_design_page.py:174 Начальное значение счетчика соус: 0
+[32mINFO    [0m test_design_page:test_design_page.py:177 Добавление соус
+[32mINFO    [0m pages.design_page:design_page.py:40 Перетаскивание ингредиента ['xpath', "//ul[2]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] в конструктор
+[32mINFO    [0m test_design_page:test_design_page.py:188 Конечное значение счетчика соус: 1
+[32mINFO    [0m test_design_page:test_design_page.py:192 Ожидаемое значение: 1
+[32mINFO    [0m test_design_page:test_design_page.py:195 ✅ Счетчик соус увеличился правильно: 0 → 1
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: chrome
+[32mINFO    [0m test_counter_increases_correctly[chrome-\u0441\u043e\u0443\u0441 +1]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_counter_increases_correctly[chrome-\u0441\u043e\u0443\u0441 +1]
+[32mINFO    [0m test_counter_increases_correctly[chrome-\u0441\u043e\u0443\u0441 +1]:conftest.py:133 ==============================

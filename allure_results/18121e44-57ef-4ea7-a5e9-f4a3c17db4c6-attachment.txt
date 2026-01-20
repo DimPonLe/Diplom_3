@@ -1,0 +1,31 @@
+[32mINFO    [0m test_order_in_work_with_base_page_methods[chrome]:conftest.py:123 ==============================
+[32mINFO    [0m test_order_in_work_with_base_page_methods[chrome]:conftest.py:124 НАЧАЛО ТЕСТА: test_order_in_work_with_base_page_methods[chrome]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: chrome
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_page_order:test_page_order.py:176 Тест: Заказ появляется в 'В работе' с ведущим нулём
+[32mINFO    [0m test_page_order:test_page_order.py:183 Шаг 1: Авторизация
+[32mINFO    [0m pages.login_page:login_page.py:59 Регистрация и логин нового пользователя
+[32mINFO    [0m helpers.register_user:register_user.py:19 Попытка 1: Регистрация brian54@ya.ru
+[32mINFO    [0m helpers.register_user:register_user.py:32 Успешная регистрация: brian54@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:64 Зарегистрирован пользователь: brian54@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:21 Начало логина для пользователя: brian54@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:47 Нажатие кнопки входа
+[32mINFO    [0m pages.login_page:login_page.py:55 ✅ Логин успешен для пользователя: brian54@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:70 ✅ Новый пользователь успешно залогинен: brian54@ya.ru
+[32mINFO    [0m test_page_order:test_page_order.py:190 Шаг 2: Создание заказа
+[32mINFO    [0m pages.design_page:design_page.py:40 Перетаскивание ингредиента ['xpath', "//ul[1]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] в конструктор
+[32mINFO    [0m pages.design_page:design_page.py:40 Перетаскивание ингредиента ['xpath', "//ul[2]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] в конструктор
+[32mINFO    [0m test_page_order:test_page_order.py:203 Ингредиенты добавлены
+[32mINFO    [0m test_page_order:test_page_order.py:212 Ожидание реального номера заказа
+[32mINFO    [0m pages.design_page:design_page.py:109 Ожидание реального номера заказа (не 9999)
+[32mINFO    [0m pages.design_page:design_page.py:116 Получен реальный номер заказа: 344561
+[32mINFO    [0m test_page_order:test_page_order.py:215 Создан заказ: 344561, ожидаем в UI: 0344561
+[32mINFO    [0m test_page_order:test_page_order.py:219 Шаг 3: Проверка в разделе 'В работе'
+[32mINFO    [0m test_page_order:test_page_order.py:224 Ожидание заказа 0344561 в разделе 'В работе'
+[32mINFO    [0m pages.order_page:order_page.py:51 Ожидание заказа 0344561 в разделе 'В работе'
+[32mINFO    [0m pages.order_page:order_page.py:73 ✅ Заказ 0344561 найден на попытке 1
+[32mINFO    [0m test_page_order:test_page_order.py:226 ✅ Заказ найден: 0344561
+[32mINFO    [0m test_page_order:test_page_order.py:230 ✅ Номер заказа совпадает с ожидаемым
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: chrome
+[32mINFO    [0m test_order_in_work_with_base_page_methods[chrome]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_order_in_work_with_base_page_methods[chrome]
+[32mINFO    [0m test_order_in_work_with_base_page_methods[chrome]:conftest.py:133 ==============================

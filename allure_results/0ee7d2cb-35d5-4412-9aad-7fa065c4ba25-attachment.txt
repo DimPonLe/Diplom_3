@@ -1,0 +1,21 @@
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[firefox]:conftest.py:123 ==============================
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[firefox]:conftest.py:124 НАЧАЛО ТЕСТА: test_navigate_to_login_and_back_to_order[firefox]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: firefox
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_design_page:test_design_page.py:59 Тест: Переход на страницу заказов
+[32mINFO    [0m test_design_page:test_design_page.py:78 Клик на кнопку заказов
+[33mWARNING [0m test_design_page:test_design_page.py:83 Обычный клик не сработал: Message: Element <p class="AppHeader_header__linkText__3q_va ml-2"> is not clickable at point (300,44) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:202:5
+ElementClickInterceptedError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:354:5
+webdriverClickElement@chrome://remote/content/marionette/interaction.sys.mjs:175:11
+interaction.clickElement@chrome://remote/content/marionette/interaction.sys.mjs:134:11
+clickElement@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:328:29
+receiveMessage@chrome://remote/content/marionette/actors/MarionetteCommandsChild.sys.mjs:210:31
+
+[32mINFO    [0m test_design_page:test_design_page.py:91 Текущий URL: https://stellarburgers.education-services.ru/feed
+[32mINFO    [0m test_design_page:test_design_page.py:94 ✅ URL содержит '/feed'
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: firefox
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[firefox]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_navigate_to_login_and_back_to_order[firefox]
+[32mINFO    [0m test_navigate_to_login_and_back_to_order[firefox]:conftest.py:133 ==============================

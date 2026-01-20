@@ -1,0 +1,30 @@
+[32mINFO    [0m test_today_counter_increases[chrome]:conftest.py:123 ==============================
+[32mINFO    [0m test_today_counter_increases[chrome]:conftest.py:124 НАЧАЛО ТЕСТА: test_today_counter_increases[chrome]
+[32mINFO    [0m conftest:conftest.py:56 Инициализация драйвера для браузера: chrome
+[32mINFO    [0m conftest:conftest.py:71 Открытие URL: https://stellarburgers.education-services.ru/
+[32mINFO    [0m test_page_order:test_page_order.py:104 Тест: Счетчик за сегодня увеличивается после создания заказа
+[32mINFO    [0m test_page_order:test_page_order.py:110 Шаг 1: Авторизация
+[32mINFO    [0m pages.login_page:login_page.py:59 Регистрация и логин нового пользователя
+[32mINFO    [0m helpers.register_user:register_user.py:19 Попытка 1: Регистрация vmoss@ya.ru
+[32mINFO    [0m helpers.register_user:register_user.py:32 Успешная регистрация: vmoss@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:64 Зарегистрирован пользователь: vmoss@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:21 Начало логина для пользователя: vmoss@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:47 Нажатие кнопки входа
+[32mINFO    [0m pages.login_page:login_page.py:55 ✅ Логин успешен для пользователя: vmoss@ya.ru
+[32mINFO    [0m pages.login_page:login_page.py:70 ✅ Новый пользователь успешно залогинен: vmoss@ya.ru
+[32mINFO    [0m test_page_order:test_page_order.py:117 Шаг 2: Получение начального счетчика за сегодня
+[32mINFO    [0m test_page_order:test_page_order.py:121 Начальный счетчик за сегодня: 272
+[32mINFO    [0m test_page_order:test_page_order.py:125 Шаг 3: Переход на главную
+[32mINFO    [0m test_page_order:test_page_order.py:132 Шаг 4: Добавление ингредиентов
+[32mINFO    [0m pages.design_page:design_page.py:40 Перетаскивание ингредиента ['xpath', "//ul[1]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] в конструктор
+[32mINFO    [0m pages.design_page:design_page.py:40 Перетаскивание ингредиента ['xpath', "//ul[2]/a[1]/p[contains(@class, 'BurgerIngredient_ingredient__text')]"] в конструктор
+[32mINFO    [0m test_page_order:test_page_order.py:141 Ингредиенты добавлены
+[32mINFO    [0m test_page_order:test_page_order.py:145 Шаг 5: Оформление заказа
+[32mINFO    [0m test_page_order:test_page_order.py:152 ✅ Заказ создан
+[32mINFO    [0m test_page_order:test_page_order.py:156 Шаг 6: Проверка счетчика за сегодня
+[32mINFO    [0m test_page_order:test_page_order.py:160 Конечный счетчик за сегодня: 273
+[32mINFO    [0m test_page_order:test_page_order.py:164 Проверка: было 272, стало 273
+[32mINFO    [0m test_page_order:test_page_order.py:167 ✅ Счетчик за сегодня увеличился на 1
+[32mINFO    [0m conftest:conftest.py:76 Закрытие браузера: chrome
+[32mINFO    [0m test_today_counter_increases[chrome]:conftest.py:132 ОКОНЧАНИЕ ТЕСТА: test_today_counter_increases[chrome]
+[32mINFO    [0m test_today_counter_increases[chrome]:conftest.py:133 ==============================
